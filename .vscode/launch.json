@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-FChickenApplication<FChicken>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.FChicken.FChickenApplication",
+            "projectName": "FChicken",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
